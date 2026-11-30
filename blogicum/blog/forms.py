@@ -32,6 +32,7 @@ class PostForm(forms.ModelForm):
             'location',
             'category',
             'image',
+            'is_published',
         )
         widgets = {
             'pub_date': forms.DateTimeInput(
